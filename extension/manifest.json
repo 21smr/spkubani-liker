@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "СПКубани - лайки",
+  "version": "2.2",
+  "description": "Ставит «Нравится» на новости организаторов и отзывы на spkubani.club с выбором даты, частоты и паузой",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://spkubani.club/*"],
+  "icons": { "128": "icon.png" },
+  "action": {
+    "default_icon": "icon.png",
+    "default_popup": "popup.html",
+    "default_title": "СПКубани - лайки"
+  }
+}
